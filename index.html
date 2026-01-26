@@ -3,7 +3,25 @@
 <head>
     <title>Combinators</title>
     <style>
+        /* descendant selector (space) */
+        span div {
+            color:orange;
+        }
         
+        /* child selector [>] */
+        span > div {
+            font-size:large;
+        }
+            
+
+        /* adjecent sibling selector (+)*/
+        span + div {
+            color:red;
+        }
+        
+        span ~ div {
+            background-color:yellow;
+        }
     </style>
 </head>
 
